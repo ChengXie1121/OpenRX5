@@ -1,0 +1,1194 @@
+# RX5 field test  2026-11-16 08:07:59  writes=ON  out=rx5_field_20261116_080759
+route to 192.168.1.254: local=192.168.1.33
+route to 192.168.42.1: local=10.2.223.212
+route to 192.168.100.1: local=10.2.223.212
+route to 192.168.1.1: local=192.168.1.33
+host=192.168.1.254
+
+## TCP ports
+80:open, 554:closed, 3333:open, 8192:open, 21:closed, 23:closed, 8080:closed, 7878:closed, 8787:closed
+(6.1s)
+
+## cmd=3016  heartbeat
+[3333] 已連上,開始背景聽
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3016</Cmd>
+<Status>0</Status>
+</Function>
+(0.0s)
+
+## cmd=3012  韌體版本
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3012</Cmd>
+<Status>0</Status>
+<String>DVR52AFHW3_YL_V3.19_TS</String>
+</Function>
+(0.0s)
+
+## cmd=8005  App 開場指紋
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>8005</Cmd>
+<Status>0</Status>
+<String>*LZXA221_935H_V1.05-WZX_456#_MODIFY*May 28 2021, 14:47:57</String>
+</Function>
+(0.0s)
+
+## cmd=3037  目前工作模式
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3037</Cmd>
+<Status>0</Status>
+<Value>1</Value>
+</Function>
+(0.0s)
+
+## cmd=3031&str=all  完整設定選單
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>B424</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3014  全部設定目前值
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>1002</Cmd>
+<Status>0</Status>
+<Cmd>2016</Cmd>
+<Status>1</Status>
+<Cmd>2001</Cmd>
+<Status>1</Status>
+<Cmd>2002</Cmd>
+<Status>0</Status>
+<Cmd>2003</Cmd>
+<Status>1</Status>
+<Cmd>2004</Cmd>
+<Status>1</Status>
+<Cmd>2005</Cmd>
+<Status>0</Status>
+<Cmd>2020</Cmd>
+<Status>50</Status>
+<Cmd>2021</Cmd>
+<Status>0</Status>
+<Cmd>2022</Cmd>
+<Status>8000</Status>
+<Cmd>2023</Cmd>
+<Status>0</Status>
+<Cmd>2024</Cmd>
+<Status>0</Status>
+<Cmd>2006</Cmd>
+<Status>0</Status>
+<Cmd>2007</Cmd>
+<Status>1</Status>
+<Cmd>2008</Cmd>
+<Status>1</Status>
+<Cmd>2011</Cmd>
+<Status>0</Status>
+<Cmd>2012</Cmd>
+<Status>1</Status>
+<Cmd>3007</Cmd>
+<Status>0</Status>
+<Cmd>3008</Cmd>
+<Status>7</Status>
+<Cmd>3009</Cmd>
+<Status>0</Status>
+<Cmd>3028</Cmd>
+<Status>2</Status>
+<Cmd>3033</Cmd>
+<Status>0</Status>
+</Function>
+
+(0.0s)
+
+## cmd=3024  SD 卡狀態
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3024</Cmd>
+<Status>0</Status>
+<Value>33</Value>
+</Function>
+(0.0s)
+
+## cmd=2016  錄影秒數 / 是否錄影中
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>2016</Cmd>
+<Status>0</Status>
+<Value>31</Value>
+</Function>
+(0.0s)
+
+## cmd=2009  最長 / 剩餘錄影時間
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>2009</Cmd>
+<Status>0</Status>
+<Value>8545</Value>
+</Function>
+(0.0s)
+
+## cmd=3017  剩餘空間
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3017</Cmd>
+<Status>0</Status>
+<Value>27362131968</Value>
+</Function>
+(0.0s)
+
+## cmd=3019  電量
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3019</Cmd>
+<Status>0</Status>
+<Value>5</Value>
+</Function>
+(0.0s)
+
+## cmd=3030  解析度清單
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Name>FHD P30+FHD P30</Name>
+<Index>0</Index>
+<Size>1920*1080</Size>
+<FrameRate>30</FrameRate>
+<Type>3</Type>
+</Item>
+</LIST>
+
+(0.0s)
+
+## cmd=2019  live 連結(原廠 App 每次連線都送)
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<MovieLiveViewLink>http://192.168.1.254:8192</MovieLiveViewLink>
+<PhotoLiveViewLink>http://192.168.1.254:8192</PhotoLiveViewLink>
+</LIST>
+
+(0.0s)
+
+## cmd=3029  WiFi 設定(密碼會遮掉)
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<SSID>SNJRX</SSID>
+<PASSPHRASE>********</PASSPHRASE>
+</LIST>
+
+(0.0s)
+
+## cmd=3015  檔案列表
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<ALLFile><File>
+<NAME>2021_0101_000011_001B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000011_001B.TS</FPATH>
+<SIZE>279483244</SIZE>
+<TIMECODE>1377894501</TIMECODE>
+<TIME>2021/01/01 00:03:10</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000011_002A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000011_002A.TS</FPATH>
+<SIZE>279483808</SIZE>
+<TIMECODE>1377894501</TIMECODE>
+<TIME>2021/01/01 00:03:10</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000311_003A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000311_003A.TS</FPATH>
+<SIZE>262490112</SIZE>
+<TIMECODE>1377894589</TIMECODE>
+<TIME>2021/01/01 00:05:58</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000311_004B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000311_004B.TS</FPATH>
+<SIZE>262457400</SIZE>
+<TIMECODE>1377894589</TIMECODE>
+<TIME>2021/01/01 00:05:58</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_015645_005B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_015645_005B.TS</FPATH>
+<SIZE>279470272</SIZE>
+<TIMECODE>1567595768</TIMECODE>
+<TIME>2026/11/15 19:39:48</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_015645_006A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_015645_006A.TS</FPATH>
+<SIZE>279480424</SIZE>
+<TIMECODE>1567595768</TIMECODE>
+<TIME>2026/11/15 19:39:48</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_193949_007A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_193949_007A.TS</FPATH>
+<SIZE>249478256</SIZE>
+<TIMECODE>1567595854</TIMECODE>
+<TIME>2026/11/15 19:42:28</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_193949_008B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_193949_008B.TS</FPATH>
+<SIZE>249060896</SIZE>
+<TIMECODE>1567595854</TIMECODE>
+<TIME>2026/11/15 19:42:28</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_224231_009B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_224231_009B.TS</FPATH>
+<SIZE>55122352</SIZE>
+<TIMECODE>1567602019</TIMECODE>
+<TIME>2026/11/15 22:43:06</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_224231_010A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_224231_010A.TS</FPATH>
+<SIZE>55566784</SIZE>
+<TIMECODE>1567602018</TIMECODE>
+<TIME>2026/11/15 22:43:04</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1116_075431_011B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1116_075431_011B.TS</FPATH>
+<SIZE>279500916</SIZE>
+<TIMECODE>1567637295</TIMECODE>
+<TIME>2026/11/16 07:57:30</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1116_075431_012A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1116_075431_012A.TS</FPATH>
+<SIZE>279512572</SIZE>
+<TIMECODE>1567637295</TIMECODE>
+<TIME>2026/11/16 07:57:30</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1116_075731_013B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1116_075731_013B.TS</FPATH>
+<SIZE>279509564</SIZE>
+<TIMECODE>1567637519</TIM
+...(共 4711 字,全文在 cmd_3015.xml)
+(0.2s)
+
+## cmd=3031  選單(不帶 str)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3014</Cmd>
+<Status>-21</Status>
+</Function>
+(0.0s)
+
+## cmd=3031&str=2003  選單 str=2003 循環錄影
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>8F62</CHK>
+</LIST>
+
+(0.1s)
+
+## cmd=3031&str=2011  選單 str=2011 G-sensor
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>C603</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=2006  選單 str=2006 移動偵測
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>067B</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=2012  選單 str=2012 開機錄影
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>68D8</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=2004  選單 str=2004 WDR
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>DB89</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=2008  選單 str=2008 日期浮水印
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>A9A5</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=3008  選單 str=3008 語言
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>DD21</CHK>
+</LIST>
+
+(0.0s)
+
+## cmd=3031&str=2020  選單 str=2020 未知
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>D9A9</CHK>
+</LIST>
+
+(0.1s)
+
+## cmd=3031&str=2022  選單 str=2022 未知
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>AE17</CHK>
+</LIST>
+
+(0.0s)
+
+## 回應延遲(3016 連打 20 次)
+3016 x20: min=18ms avg=23ms max=32ms
+(0.5s)
+
+## 送過 2019 之後再看 554(RTSP 會不會被打開)
+554=closed
+(1.0s)
+
+## 目錄列表 /
+GET / -> 200 type=text/html 1114 bytes; links=['/LOG', '/CardStatus.txt', '/CardStatus.txt?del=1', '/NOVATEK', '/System%2']
+(0.1s)
+
+## 目錄列表 /Novatek/
+GET /Novatek/ -> 200 type=text/html 735 bytes; links=['/Novatek/MOVIE']
+(0.1s)
+
+## 目錄列表 /Novatek/Movie/
+GET /Novatek/Movie/ -> 200 type=text/html 5394 bytes; links=['/Novatek/Movie/2021_0101_000011_001B.TS', '/Novatek/Movie/2021_0101_000011_001B.TS?del=1', '/Novatek/Movie/2021_0101_000011_002A.TS', '/Novatek/Movie/2021_0101_000011_002A.TS?del=1', '/Novatek/Movie/2021_0101_000311_003A.TS', '/Novatek/Movie/2021_0101_000311_003A.TS?del=1', '/Novatek/Movie/2021_0101_000311_004B.TS', '/Novatek/Movie/2021_0101_000311_004B.TS?del=1', '/Novatek/Movie/2021_0101_015645_005B.TS', '/Novatek/Movie/2021_0101_015645_005B.TS?del=1', '/Novatek/Movie/2021_0101_015645_006A.TS', '/Novatek/Movie/2021_0101_015645_006A.TS?del=1', '/Novatek/Movie/2026_1115_193949_007A.TS', '/Novatek/Movie/2026_1115_193949_007A.TS?del=1', '/Novatek/Movie/2026_1115_193949_008B.TS', '/Novatek/Movie/2026_1115_193949_008B.TS?del=1', '/Novatek/Movie/2026_1115_224231_009B.TS', '/Novatek/Movie/2026_1115_224231_009B.TS?del=1', '/Novatek/Movie/2026_1115_224231_010A.TS', '/Novatek/Movie/2026_1115_224231_010A.TS?del=1', '/Novatek/Movie/2026_1116_075431_011B.TS', '/Novatek/Movie/2026_1116_075431_011B.TS?del=1', '/Novatek/Movie/2026_1116_075431_012A.TS', '/Novatek/Movie/2026_1116_075431_012A.TS?del=1', '/Novatek/Movie/2026_1116_075731_013B.TS', '/Novatek/Movie/2026_1116_075731_013B.TS?del=1', '/Novatek/Movie/2026_1116_075731_014A.TS', '/Novatek/Movie/2026_1116_075731_014A.TS?del=1', '/Novatek/Movie/2026_1116_080031_015A.TS', '/Novatek/Movie/2026_1116_080031_015A.TS?del=1', '/Novatek/Movie/2026_1116_080031_016B.TS', '/Novatek/Movie/2026_1116_080031_016B.TS?del=1', '/Novatek/Movie/2026_1116_080331_017A.TS', '/Novatek/Movie/2026_1116_080331_017A.TS?del=1', '/Novatek/Movie/2026_1116_080331_018B.TS', '/Novatek/Movie/2026_1116_080331_018B.TS?del=1', '/Novatek/Movie/2026_1116_080736_019B.TS', '/Novatek/Movie/2026_1116_080736_019B.TS?del=1', '/Novatek/Movie/2026_1116_080736_020A.TS', '/Novatek/Movie/2026_1116_080736_020A.TS?del=1']
+(0.2s)
+
+## 目錄列表 /Novatek/RO/
+GET /Novatek/RO/ -> 200 type=text/html 128 bytes; links=[]
+(0.1s)
+
+## 目錄列表 /Novatek/EMR/
+GET /Novatek/EMR/ -> 200 type=text/html 128 bytes; links=[]
+(0.1s)
+
+## 目錄列表 /Novatek/Photo/
+GET /Novatek/Photo/ -> 200 type=text/html 128 bytes; links=[]
+(0.1s)
+
+## 目錄列表 /DCIM/
+GET /DCIM/ -> 200 type=text/html 128 bytes; links=[]
+(0.1s)
+
+## MJPEG :8192
+:8192 -> 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=409600 frames=64 first_frame=6311 bytes
+(2.2s)
+
+## MJPEG 量 5 秒 fps / 解析度
+ERROR: RemoteDisconnected: Remote end closed connection without response
+(0.0s)
+
+## RTSP OPTIONS(唯讀)
+554 沒開,略過
+(1.0s)
+
+>>> 開始寫入測試:請讓 a-Shell 留在前景、不要鎖螢幕 <<<
+
+## W1 校時 3005/3006
+3005 -> Status 0;3006 -> Status 0;設定為 2026-11-16 08:08:12
+(0.1s)
+
+## W4 原值寫回(測可寫性,設定不變)
+2003 par=1(原值)-> Status 0;讀回 1;錄影旗標 2016=1
+2011 par=0(原值)-> Status 0;讀回 0;錄影旗標 2016=1
+2006 par=0(原值)-> Status 0;讀回 0;錄影旗標 2016=1
+2004 par=1(原值)-> Status 0;讀回 1;錄影旗標 2016=1
+2008 par=1(原值)-> Status 0;讀回 1;錄影旗標 2016=1
+2012 par=1(原值)-> Status 0;讀回 1;錄影旗標 2016=1
+(0.7s)
+
+## W5 設定範圍探測 2011 / 2003(試完改回原值)
+2011 par=1 -> Status 0;讀回 0
+2011 par=2 -> Status 0;讀回 0
+2011 par=3 -> Status 0;讀回 0
+還原 2011 par=0 第 1 次 -> Status 0;讀回 0
+2003 par=0 -> Status 0;讀回 1
+2003 par=2 -> Status 0;讀回 1
+2003 par=3 -> Status 0;讀回 1
+還原 2003 par=1 第 1 次 -> Status 0;讀回 1
+(8.5s)
+
+## W2 3028 切即時畫面
+3028 原值(讀取階段)= 2
+3028 par=0 -> Status 0
+:8192 -> 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=409600 frames=69 first_frame=5889 bytes
+3028 par=1 -> Status 0
+:8192 -> 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=409600 frames=69 first_frame=5733 bytes
+3028 par=3 -> Status 0
+:8192 -> 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=409600 frames=66 first_frame=6008 bytes
+還原 3028 par=2 第 1 次 -> Status 0;讀回 2
+(15.0s)
+
+## 確認探測過的設定都已還原
+第 1 次檢查 2011 / 2003 / 3028 是否回到原值:全部正確
+(0.0s)
+
+## W3 3001 切 playback 再切回錄影
+3001 par=2 -> Status 0
+playback 中 3037=3 554=closed
+playback 中 3015 共 20 個檔
+  恢復錄影 第 1 次(剩 60 秒)
+  3001 par=1 -> Status 0
+  錄影檢查:3037=0 3014.2016=0 2016 秒數 [0, 0, 0]
+  2001 par=1 -> Status 0
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [2, 5]
+W3 結果:已恢復錄影
+(26.1s)
+
+## 下載相關測試
+下載階段使用重新列出的檔案列表
+
+22 files; attr 分布={'32': 22}; 資料夾=['A:\\Novatek\\Movie']
+正在錄(流水號最大):['2026_1116_080856_021B.TS', '2026_1116_080856_022A.TS']
+
+## 讀正在錄的檔前 1 MB(錄影中能不能存取)
+2026_1116_080856_022A.TS -> 200 len=8388608 listed=8388608 got=1048576 ts_sync=True
+(0.8s)
+選用的檔案組:{'B': '2026_1116_080736_019B.TS', 'A': '2026_1116_080736_020A.TS'}
+
+## 縮圖 4001 (A) 2026_1116_080736_020A.TS
+4001 -> 200 text/xml 98 bytes head=3c3f786d
+(0.0s)
+
+## 檔頭 (A)
+GET -> 200 type=application/octet-stream len=96504160 listed=96504160 accept-ranges=bytes ts_sync=True
+(0.2s)
+
+## 縮圖 4001 (B) 2026_1116_080736_019B.TS
+4001 -> 200 text/xml 98 bytes head=3c3f786d
+(0.0s)
+
+## 檔頭 (B)
+GET -> 200 type=application/octet-stream len=96564508 listed=96564508 accept-ranges=bytes ts_sync=True
+(0.0s)
+
+## Range 請求(續傳可行性)
+Range bytes=1000000-1001023 -> 206 content-range=bytes 1000000-1001023/96504160 got=1024
+(0.0s)
+
+## HEAD(VLC 會先問檔案大小)
+HEAD -> 200 headers={'Server': 'hfs/1.00.000', 'Cache-Control': 'no-store, no-cache, must-revalidate', 'Pragma': 'no-cache', 'Accept-Ranges': 'bytes', 'Content-Length': '96504160', 'Content-Type': 'application/octet-stream', 'Connection': 'close'}
+(0.0s)
+
+## 檔尾 Range(VLC 拖時間軸用)
+檔尾 Range bytes=95455584-95459679 -> 206 content-range=bytes 95455584-95459679/96504160 got=4096
+(0.0s)
+
+## 同時下載前後鏡頭(並排播放可行性)
+同時兩路下載各 8 MB:{'A': '128 bytes in 0.1s = 0.00 MB/s', 'heartbeat_during': '40ms', 'B': '8388608 bytes in 6.4s = 1.31 MB/s'}
+(6.4s)
+
+## 完整下載 (A) 2026_1116_080736_020A.TS(給 Mac 測 remux 和前後同步)
+2026_1116_080736_020A.TS: 96504160/96504160 bytes in 80s = 1.21 MB/s completed=True
+(79.9s)
+
+## 完整下載 (B) 2026_1116_080736_019B.TS(給 Mac 測 remux 和前後同步)
+2026_1116_080736_019B.TS: 96564508/96564508 bytes in 79s = 1.22 MB/s completed=True
+(79.2s)
+(166.9s)
+
+## 最後狀態 3014 / 3015
+(0.4s)
+
+## 最後確認錄影狀態
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [173, 176]
+
+========================================
+RECORDING OK:記錄器在錄影中
+跟開始時不同的設定:無
+========================================
+(3.2s)

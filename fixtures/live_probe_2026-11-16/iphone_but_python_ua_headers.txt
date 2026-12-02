@@ -1,0 +1,5 @@
+Server: eCos/1.0
+Connection: close
+Cache-Control: no-store, no-cache, must-revalidate, pre-check=0, post-check=0, max-age=0
+Pragma: no-cache
+Content-Type: multipart/x-mixed-replace;boundary=arflebarfle

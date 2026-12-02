@@ -1,0 +1,35 @@
+# RX5 live probe 2  2026-11-16 18:07:39  (唯讀)
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [22, 25]
+錄影中=True
+
+## A0 raw + close
+A0_close_raw: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=68348 frames=3 → 串流
+(0.2s)
+
+## A keep-alive
+A_keepalive: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=72692 frames=3 → 串流
+(0.8s)
+
+## B 第一條沒關又開第二條
+B1_first: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=22012 frames=1 → 串流
+B2_second_while_first_open: '' type=None got=0 frames=0 → 其他/無回應
+(0.3s)
+
+## C 同時讀 port 80
+C_with_port80_reads: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=69796 frames=3 → 串流
+同時的 port 80 讀取:{'3014': True, '2016': True}
+(0.3s)
+
+## D 0.1 秒內重連
+D1_before: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=17668 frames=1 → 串流
+D2_reconnect_0.1s: 'HTTP/1.1 200 OK' type=multipart/x-mixed-replace;boundary=arflebarfle got=72692 frames=3 → 串流
+(0.3s)
+
+## 最後確認錄影狀態
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [42, 45]
+
+========================================
+RECORDING OK:記錄器在錄影中
+跟開始時不同的設定:無
+========================================
+(3.2s)

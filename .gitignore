@@ -1,0 +1,7 @@
+apk/
+out_*/
+so_*/
+jadx_*.log
+__pycache__/
+*.pyc
+samples/

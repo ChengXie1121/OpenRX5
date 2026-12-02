@@ -1,0 +1,303 @@
+# RX5 phone probe  host=192.168.1.254  2026-11-15 22:42:58
+
+## TCP ports
+80: open
+554: closed
+3333: open
+8192: open
+7878: closed
+8787: closed
+
+## cmd=3016  heartbeat
+http://192.168.1.254/?custom=1&cmd=3016
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3016</Cmd>
+<Status>0</Status>
+</Function>
+
+## cmd=3012  韌體版本
+http://192.168.1.254/?custom=1&cmd=3012
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3012</Cmd>
+<Status>0</Status>
+<String>DVR52AFHW3_YL_V3.19_TS</String>
+</Function>
+
+## cmd=8005  App 開場指紋
+http://192.168.1.254/?custom=1&cmd=8005
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>8005</Cmd>
+<Status>0</Status>
+<String>*LZXA221_935H_V1.05-WZX_456#_MODIFY*May 28 2021, 14:47:57</String>
+</Function>
+
+## cmd=3037  目前工作模式
+http://192.168.1.254/?custom=1&cmd=3037
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3037</Cmd>
+<Status>0</Status>
+<Value>1</Value>
+</Function>
+
+## cmd=3031  完整設定選單
+http://192.168.1.254/?custom=1&cmd=3031&str=all
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<Item>
+<Cmd>1002</Cmd>
+<Name>PHOTO_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>2MHD</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2002</Cmd>
+<Name>MOVIE_SIZE</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>1920x1080P30_1920x1080P30</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2005</Cmd>
+<Name>EV</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>0.0</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>2007</Cmd>
+<Name>MOVIE_AUDIO</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>OFF</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>ON</Id>
+</Option>
+</MenuList>
+</Item>
+<Item>
+<Cmd>3007</Cmd>
+<Name>AUTO_POWER_OFF</Name>
+<MenuList>
+<Option>
+<Index>0</Index>
+<Id>ON</Id>
+</Option>
+<Option>
+<Index>1</Index>
+<Id>3MIN</Id>
+</Option>
+<Option>
+<Index>2</Index>
+<Id>5MIN</Id>
+</Option>
+<Option>
+<Index>3</Index>
+<Id>10MIN</Id>
+</Option>
+</MenuList>
+</Item>
+<CHK>B424</CHK>
+</LIST>
+
+
+## cmd=3014  全部設定目前值
+http://192.168.1.254/?custom=1&cmd=3014
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>1002</Cmd>
+<Status>0</Status>
+<Cmd>2016</Cmd>
+<Status>1</Status>
+<Cmd>2001</Cmd>
+<Status>1</Status>
+<Cmd>2002</Cmd>
+<Status>0</Status>
+<Cmd>2003</Cmd>
+<Status>1</Status>
+<Cmd>2004</Cmd>
+<Status>1</Status>
+<Cmd>2005</Cmd>
+<Status>0</Status>
+<Cmd>2020</Cmd>
+<Status>50</Status>
+<Cmd>2021</Cmd>
+<Status>0</Status>
+<Cmd>2022</Cmd>
+<Status>8000</Status>
+<Cmd>2023</Cmd>
+<Status>0</Status>
+<Cmd>2024</Cmd>
+<Status>0</Status>
+<Cmd>2006</Cmd>
+<Status>0</Status>
+<Cmd>2007</Cmd>
+<Status>1</Status>
+<Cmd>2008</Cmd>
+<Status>1</Status>
+<Cmd>2011</Cmd>
+<Status>0</Status>
+<Cmd>2012</Cmd>
+<Status>1</Status>
+<Cmd>3007</Cmd>
+<Status>0</Status>
+<Cmd>3008</Cmd>
+<Status>7</Status>
+<Cmd>3009</Cmd>
+<Status>0</Status>
+<Cmd>3028</Cmd>
+<Status>2</Status>
+<Cmd>3033</Cmd>
+<Status>0</Status>
+</Function>
+
+
+## cmd=3024  SD 卡狀態
+http://192.168.1.254/?custom=1&cmd=3024
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3024</Cmd>
+<Status>0</Status>
+<Value>33</Value>
+</Function>
+
+## cmd=2016  是否錄影中
+http://192.168.1.254/?custom=1&cmd=2016
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>2016</Cmd>
+<Status>0</Status>
+<Value>31</Value>
+</Function>
+
+## cmd=3017  剩餘空間
+http://192.168.1.254/?custom=1&cmd=3017
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3017</Cmd>
+<Status>0</Status>
+<Value>29629415424</Value>
+</Function>
+
+## cmd=3019  電量
+http://192.168.1.254/?custom=1&cmd=3019
+HTTP 200 (0.0s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<Function>
+<Cmd>3019</Cmd>
+<Status>0</Status>
+<Value>5</Value>
+</Function>
+
+## cmd=3015  檔案列表
+http://192.168.1.254/?custom=1&cmd=3015
+HTTP 200 (0.3s)
+<?xml version="1.0" encoding="UTF-8" ?>
+<LIST>
+<ALLFile><File>
+<NAME>2021_0101_000011_001B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000011_001B.TS</FPATH>
+<SIZE>279483244</SIZE>
+<TIMECODE>1377894501</TIMECODE>
+<TIME>2021/01/01 00:03:10</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000011_002A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000011_002A.TS</FPATH>
+<SIZE>279483808</SIZE>
+<TIMECODE>1377894501</TIMECODE>
+<TIME>2021/01/01 00:03:10</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000311_003A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000311_003A.TS</FPATH>
+<SIZE>262490112</SIZE>
+<TIMECODE>1377894589</TIMECODE>
+<TIME>2021/01/01 00:05:58</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_000311_004B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_000311_004B.TS</FPATH>
+<SIZE>262457400</SIZE>
+<TIMECODE>1377894589</TIMECODE>
+<TIME>2021/01/01 00:05:58</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_015645_005B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_015645_005B.TS</FPATH>
+<SIZE>279470272</SIZE>
+<TIMECODE>1567595768</TIMECODE>
+<TIME>2026/11/15 19:39:48</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2021_0101_015645_006A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2021_0101_015645_006A.TS</FPATH>
+<SIZE>279480424</SIZE>
+<TIMECODE>1567595768</TIMECODE>
+<TIME>2026/11/15 19:39:48</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_193949_007A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_193949_007A.TS</FPATH>
+<SIZE>249478256</SIZE>
+<TIMECODE>1567595854</TIMECODE>
+<TIME>2026/11/15 19:42:28</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_193949_008B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_193949_008B.TS</FPATH>
+<SIZE>249060896</SIZE>
+<TIMECODE>1567595854</TIMECODE>
+<TIME>2026/11/15 19:42:28</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_224231_009B.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_224231_009B.TS</FPATH>
+<SIZE>47185920</SIZE>
+<TIMECODE>1567602016</TIMECODE>
+<TIME>2026/11/15 22:43:00</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+<ALLFile><File>
+<NAME>2026_1115_224231_010A.TS</NAME>
+<FPATH>A:\Novatek\Movie\2026_1115_224231_010A.TS</FPATH>
+<SIZE>48234496</SIZE>
+<TIMECODE>1567602016</TIMECODE>
+<TIME>2026/11/15 22:43:00</TIME>
+<ATTR>32</ATTR></File>
+</ALLFile>
+</LIST>
+

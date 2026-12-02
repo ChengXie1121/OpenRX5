@@ -1,0 +1,40 @@
+# RX5 live probe  2026-11-16 17:34:47  writes=off
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [148, 151]
+3037=1 錄影中=True
+
+## python_default
+python_default: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## iphone_all
+iphone_all: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## only_ua_iphone
+only_ua_iphone: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## only_gzip
+only_gzip: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## only_accept_lang
+only_accept_lang: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## iphone_but_python_ua
+iphone_but_python_ua: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## iphone_but_identity
+iphone_but_identity: 200 type=multipart/x-mixed-replace;boundary=arflebarfle got=204800 frames=6 → 串流
+(0.2s)
+
+## 最後確認錄影狀態
+  錄影檢查:3037=1 3014.2016=1 2016 秒數 [173, 176]
+
+========================================
+RECORDING OK:記錄器在錄影中
+跟開始時不同的設定:無
+========================================
+(3.2s)
